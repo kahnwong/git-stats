@@ -1,6 +1,6 @@
 module github.com/kahnwong/git-stats
 
-go 1.27.3
+go 1.27.5
 
 require (
 	code.gitea.io/sdk/gitea v0.25.1
